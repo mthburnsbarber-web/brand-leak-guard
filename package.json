@@ -1,7 +1,12 @@
 {
   "name": "brand-leak-guard",
-  "version": "1.0.0",
-  "private": true,
+  "version": "1.0.1",
+  "description": "Fail the deploy when a built site mentions a brand it should not",
+  "license": "MIT",
+  "repository": "github:mthburnsbarber-web/brand-leak-guard",
+  "bin": {
+    "brand-leak-guard": "./brand-leak-guard.mjs"
+  },
   "type": "module",
   "engines": {
     "node": ">=20"

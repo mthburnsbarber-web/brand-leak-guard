@@ -22,6 +22,12 @@ aborts the ship instead of relying on someone remembering to look.
 
 ## Usage
 
+Nothing to install:
+
+```bash
+npx github:mthburnsbarber-web/brand-leak-guard ./dist --self clientsite.com --terms "Agency Name,agencysite.com"
+```
+
 ```
 brand-leak-guard <dir> --self <own-domain> (--terms "a,b" | --terms-file <path>) [--json]
 ```
